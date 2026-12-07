@@ -35,7 +35,7 @@ Execute the program using runserver command.
 <body bgcolor="pink">
 
     <h1 align="center"><b>FIRST SEMESTER TIMETABLE</b></h1>
-    <h3 align="center"><b>JAI KAVINN REF NO: 26009844</b></h3>
+    <h3 align="center"><b>Jai kavinn.J.S REF NO: 26009844</b></h3>
 
     <table border="9" cellspacing="5" cellpadding="12" align="center">
 
