@@ -1,5 +1,5 @@
 # Ex02 Time Table
-## Date:
+## Date:05/12/2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -39,7 +39,7 @@ Execute the program using runserver command.
     </center>
 
     <h1 align="center"><b>FIRST SEMESTER TIMETABLE</b></h1>
-    <h3 align="center"><b>M.NITHISH REF NO: 26011090</b></h3>
+    <h3 align="center"><b>JAI KAVINN REF NO: 26009844</b></h3>
 
     <table border="9" cellspacing="5" cellpadding="12" align="center">
 
