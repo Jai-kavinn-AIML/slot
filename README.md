@@ -34,10 +34,6 @@ Execute the program using runserver command.
 </head>
 <body bgcolor="pink">
 
-    <center>
-        <img src="/static/logo.png" height="111" width="800" title="SAVEETHA LOGO">
-    </center>
-
     <h1 align="center"><b>FIRST SEMESTER TIMETABLE</b></h1>
     <h3 align="center"><b>JAI KAVINN REF NO: 26009844</b></h3>
 
