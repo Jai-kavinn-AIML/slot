@@ -153,7 +153,7 @@ Execute the program using runserver command.
 
 ---
 ## OUTPUT
-<img width="1912" height="1077" alt="image" src="https://github.com/user-attachments/assets/478a78ff-eb28-4dee-a8e4-5a5e1db838b1" />
+<img width="1536" height="865" alt="image" src="https://github.com/user-attachments/assets/ffed1af8-a2c3-4482-aced-62353eeec3f4" />
 
 
 ## RESULT
